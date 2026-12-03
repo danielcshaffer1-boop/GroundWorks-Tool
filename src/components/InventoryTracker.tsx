@@ -3667,7 +3667,7 @@ function OrderPage({
         style={{ borderColor: done ? "var(--gw-border)" : "var(--gw-accent)", color: done ? "var(--gw-text-3)" : "var(--gw-accent-text)" }}
         aria-label={done ? `Not ordered yet: ${line.item.name}` : `Mark ${line.item.name} as ordered`}
       >
-        {done ? "Undo" : "Ordered ✓"}
+        {done ? "Undo" : "Mark as ordered"}
       </button>
     </li>
   );

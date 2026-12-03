@@ -26,7 +26,7 @@ Deliveries: tap Delivery under the item, type how many came in. Fresh items: Add
 
 Closing Count: tap Closing Count, check every item, type the real number where it's wrong (partials to the nearest quarter with sales sync), tap Save Closing Count once. Storeroom counting: count the back only. Sales sync: count everything incl. the floor. Quick adjust leaves without saving.
 
-Order tab: lists low items, most urgent first, with a suggested amount (back up to double the reorder level). Tap Ordered when ordered so nobody orders twice; it clears when the delivery is logged. Share list sends it on.
+Order tab: lists low items, most urgent first, with a suggested amount (back up to double the reorder level). Tap Mark as ordered once it is ordered so nobody orders twice; it clears when the delivery is logged. Share list sends it on.
 
 Adding items (owner): Update tab > + New item. Fields: Item name (match the register name if using recipes), Counted in (unit), Category, Starting count, Reorder level, optional Amount per unit and Measure (needed for recipes). Can't delete an item: a recipe still uses it; remove it from the recipe first.
 
